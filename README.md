@@ -39,7 +39,7 @@ English is the default. Select **Settings → Tiếng Việt** for Vietnamese. P
 
 ## Chơi nhanh
 
-Chọn tướng, nhấn **Chơi** rồi mang thùng về bệ xanh. Ghép sớm để có vũ khí hoặc tích đủ bốn ô để nhận trang bị mạnh nhất. Chạm chân dung để đổi tướng. Vào **Cài đặt** để chỉnh độ khó của AI hoặc đổi ngôn ngữ.
+Chọn tướng, nhấn **Vào trận** rồi mang thùng về bệ xanh. Ghép sớm để có vũ khí hoặc tích đủ bốn ô để nhận trang bị mạnh nhất. Chạm chân dung để đổi tướng. Vào **Cài đặt** để chỉnh độ khó của AI hoặc đổi ngôn ngữ.
 
 ## Feedback
 
